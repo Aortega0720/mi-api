@@ -15,5 +15,6 @@ spec:
       containers:
       - name: mi-api
         image: aortega0720/mi-api:latest
+        imagePullPolicy: Always
         ports:
         - containerPort: 3000
